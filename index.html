@@ -2,6 +2,21 @@
 <html>
 <head>
   <title>KTJ1 AI Chat POC</title>
+   <style>
+  /* Test whether the Cisco minimize control can be shown from the host page. */
+  #divicw .chatwindow-minimize {
+   display: block !important;
+  }
+  /* Test a slightly wider desktop chat window. */
+  #divicw .main-chat-cont {
+   width: 400px !important;
+  }
+  @media only screen and (max-device-width: 720px), screen and (max-width: 703px) {
+   #divicw .main-chat-cont {
+    width: 100% !important;
+   }
+  }
+ </style>
 </head>
 <body>
   <h1>KTJ1 FAQ Chat </h1>
